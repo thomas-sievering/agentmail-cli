@@ -1,0 +1,16 @@
+{
+  "name": "agentmail-cli-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "agentmail": "./bin/agentmail.mjs"
+  },
+  "scripts": {
+    "agentmail": "node bin/agentmail.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
